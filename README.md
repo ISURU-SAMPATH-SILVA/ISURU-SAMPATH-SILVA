@@ -22,16 +22,13 @@ As the founder of **Kyrone**, I combine technical engineering with creative desi
 
 <div align="center">
 
-![LinkedIn](https://shields.io)
-![Email](https://shields.io)
-![Discord](https://shields.io)
-![Instagram](https://shields.io)
-![X](https://shields.io)
-![TikTok](https://shields.io)
-![Pinterest](https://shields.io)
-
-* 🔗 **LinkedIn:** [://linkedin.com](https://www.://linkedin.com/)
-* 📧 **Email:** [info.iusurusampath@gmail.com](mailto:info.iusurusampath@gmail.com)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Email](https://shields.io)](mailto:info.iusurusampath@gmail.com)
+[![Discord](https://shields.io)](https://discord.com)
+[![Instagram](https://shields.io)](https://instagram.com)
+[![X](https://shields.io)](https://x.com)
+[![TikTok](https://shields.io)](https://tiktok.com)
+[![Pinterest](https://shields.io)](https://pinterest.com)
 
 </div>
 
