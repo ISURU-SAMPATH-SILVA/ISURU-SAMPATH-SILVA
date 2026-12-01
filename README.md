@@ -1,9 +1,6 @@
 <div align="center">
 
-<!-- ඔබ Upload කළ Custom Banner Image එක -->
-<img src="./image_9b5cb9b1.jpg" width="100%" alt="Isuru Sampath Silva Banner" />
-
-<br/><br/>
+![Isuru Sampath Silva Banner](./image_9b5cb9b1.jpg)
 
 ### 💻 Network Engineer | 🎨 Web Designer | 🚀 Founder @ Kyrone
 
@@ -25,28 +22,13 @@ As the founder of **Kyrone**, I combine technical engineering with creative desi
 
 <div align="center">
 
-<!-- පහත YOUR-USERNAME වෙනුවට ඔබේ නිවැරදි ගිණුම් නාමයන් ඇතුළත් කරන්න -->
-<a href="https://www.linkedin.com/in/isurusampathsilva/" target="_blank">
-  <img src="https://shields.io" alt="LinkedIn" />
-</a>
-<a href="mailto:info.iusurusampath@gmail.com" target="_blank">
-  <img src="https://shields.io" alt="Email" />
-</a>
-<a href="https://discord.com" target="_blank">
-  <img src="https://shields.io" alt="Discord" />
-</a>
-<a href="https://instagram.com" target="_blank">
-  <img src="https://shields.io" alt="Instagram" />
-</a>
-<a href="https://x.com" target="_blank">
-  <img src="https://shields.io" alt="X" />
-</a>
-<a href="https://tiktok.com" target="_blank">
-  <img src="https://shields.io" alt="TikTok" />
-</a>
-<a href="https://pinterest.com" target="_blank">
-  <img src="https://shields.io" alt="Pinterest" />
-</a>
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/isurusampathsilva/)
+[![Email](https://shields.io)](mailto:info.iusurusampath@gmail.com)
+[![Discord](https://shields.io)](https://discord.com)
+[![Instagram](https://shields.io)](https://instagram.com)
+[![X](https://shields.io)](https://x.com)
+[![TikTok](https://shields.io)](https://tiktok.com)
+[![Pinterest](https://shields.io)](https://pinterest.com)
 
 </div>
 
@@ -109,12 +91,11 @@ As the founder of **Kyrone**, I combine technical engineering with creative desi
 
 <div align="center">
 
-<img src="https://shion.dev" height="170" alt="GitHub Stats" />
-<img src="https://demolab.com" height="170" alt="GitHub Streak" />
+![GitHub Stats](https://vercel.app)
 
-<br/>
+![GitHub Streak](https://vercel.app)
 
-<img src="https://shion.dev" alt="Top Languages" />
+![Top Languages](https://vercel.app)
 
 </div>
 
@@ -123,7 +104,9 @@ As the founder of **Kyrone**, I combine technical engineering with creative desi
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://vercel.app" alt="GitHub Trophies" />
+
+![GitHub Trophies](https://vercel.app)
+
 </div>
 
 ---
@@ -131,9 +114,11 @@ As the founder of **Kyrone**, I combine technical engineering with creative desi
 ## 🔝 Top Contributed Repos & Dev Quote
 
 <div align="center">
-  <img src="https://vercel.app" alt="Top Contributed Repos" />
-  <br/><br/>
-  <img src="https://vercel.app" alt="Random Dev Quote" />
+
+![Top Contributed Repos](https://vercel.app)
+
+![Random Dev Quote](https://vercel.app)
+
 </div>
 
 ---
@@ -142,21 +127,11 @@ As the founder of **Kyrone**, I combine technical engineering with creative desi
 
 <div align="center">
 
-<a href="https://buymeacoffee.com" target="_blank">
-  <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="BuyMeACoffee" />
-</a>
-<a href="https://paypal.me/ts" target="_blank">
-  <img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal" />
-</a>
-<a href="https://patreon.com/st" target="_blank">
-  <img src="https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon" />
-</a>
-<a href="https://ko-fi.com/is" target="_blank">
-  <img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-Fi" />
-</a>
+[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com)
+[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/ts)
+[![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/st)
+[![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/is)
 
-<br/><br/>
-
-<img src="https://komarev.com" alt="Profile Views" />
+![Profile Views](https://komarev.com)
 
 </div>
