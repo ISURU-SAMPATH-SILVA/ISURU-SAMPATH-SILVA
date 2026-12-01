@@ -1,103 +1,126 @@
+<div align="center">
 
-# Hello World!, I'm Isuru Sampth Silva! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px">  
+<!-- Top Dynamic Banner -->
+<img src="https://vercel.app" width="100%" alt="Banner" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=100&duration=3000&pause=1000&color=1EF736&random=true&width=435&lines=Turning+ideas+into+reality...;One+line+of+code+at+a+time!+%F0%9F%92%BB%E2%9C%A8" alt="Typing Animation" />
-</p>
+<br/>
 
-<p align="center" style="margin: 20px 0;">
-  <img src="https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif?cid=790b7611bepmu6vu1yhnik5swvrbkmvl07wpkgs46mf15frc&ep=v1_gifs_search&rid=giphy.gif&ct=g" alt="Coding Animation" style="max-width: 100%; height: auto; width: auto;">
-</p>
+<img src="https://demolab.com" alt="Typing Animation" />
 
+<br/>
 
+<img src="https://giphy.com" alt="Coding Animation" width="380px" />
 
-
----
-
-## 🚀 About Me  
-
-<p align="justify">
-I am an aspiring Software Engineer with a strong passion for <strong>technology</strong>, <strong>innovation</strong>, and <strong>problem-solving</strong>. Currently completing my internship at <strong>PayMedia</strong>, where I contribute to building scalable <strong>fintech applications</strong> using <strong>Spring Boot</strong>, <strong>microservices</strong>, and <strong>cloud technologies</strong>. I specialize in developing robust backend systems, integrating modern web solutions with <strong>React</strong> and <strong>AWS</strong>, and crafting efficient, maintainable software that drives real-world impact.
-</p>
+</div>
 
 ---
 
-## 🛠️ Tech Stack  
+## 🚀 About Me
 
-### Programming Languages  
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,html,css" alt="Programming Languages" />
-  </a>
-</p>
+I am an aspiring **Software Engineer** with a strong passion for **technology**, **innovation**, and **problem-solving**. Currently completing my internship at **PayMedia**, where I contribute to building scalable **fintech applications** using **Spring Boot**, **microservices**, and **cloud technologies**. 
 
-### Frameworks & Libraries  
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=spring,react,vue,nextjs,nodejs," alt="Frameworks & Libraries" />
-  </a>
-</p>
-
-### Tools & Platforms  
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=figma,postman,linux,mysql,,git,github,vscode,idea,postgresql,aws,azure,mongodb" alt="Tools & Platforms" />
-  </a>
-</p>  
+I specialize in developing robust backend systems, integrating modern web solutions with **React** and **AWS**, and crafting efficient, maintainable software that drives real-world impact.
 
 ---
 
-## 🌟 Beyond Code  
+## 🛠️ Tech Stack
 
-Here are a few things that define me beyond coding:  
-- 🧠 I’m passionate about building **AI-powered solutions**, including my **Top 5 Final Year Project** — an AI-based interior color recommendation system.  
-- 🚀 I founded **Zephyr Matrix**, a tech solutions company focused on **AI**, **web development**, and **digital transformation**.  
-- 💡 I enjoy combining **engineering and creativity**, crafting unique **laser-cut products** and exploring the intersection of **technology and design**.  
-- 🌍 I love learning about **cloud technologies**, **system scalability**, and **software architecture**, always looking to push the boundaries of innovation.
+<div align="center">
 
----
+### Programming Languages
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev" alt="Programming Languages" />
+</a>
 
+### Frameworks & Libraries
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev" alt="Frameworks & Libraries" />
+</a>
 
----
-## 📬 Contact Information  
+### Tools, Databases & Cloud
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev" alt="Tools & Platforms" />
+</a>
 
-<p align="center">
-  Let's connect and collaborate!  
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/isurusampathsilva" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://wa.me/078491874" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-  <a href="mailto:info.iusurusampath@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+</div>
 
 ---
 
-<p align="center">
-   Stay curious, stay passionate, and build a better future.
-</p>
-## 📊 GitHub Stats:
-## 📊 GitHub Stats:
-![Stats](https://github-readme-stats.vercel.app/api?username=ISURU-SAMPYH-SILVA&show_icons=true&theme=default&cache_seconds=60)
+## 📌 Featured Projects (Pinned Repos)
 
-![Streak](https://nirzak-streak-stats.vercel.app/?user=ISURU-SAMPYH-SILVA&theme=default&cache_seconds=60)
+<div align="center">
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ISURU-SAMPYH-SILVA&layout=compact&theme=default&cache_seconds=60)
+<!-- පහත YOUR-REPO-NAME වෙනුවට ඔබේ GitHub Repository වල නම් ඇතුළත් කරන්න -->
+<a href="https://github.com">
+  <img src="https://vercel.app" alt="Repo 1" />
+</a>
+<a href="https://github.com">
+  <img src="https://vercel.app" alt="Repo 2" />
+</a>
+
+</div>
+
+---
+
+## 🌟 Beyond Code
+
+Here are a few things that define me beyond coding:
+* 🧠 **AI & Innovation:** Passionate about building AI-powered solutions, including my **Top 5 Final Year Project** — an AI-based interior color recommendation system.
+* 🚀 **Entrepreneurship:** Founder of **Zephyr Matrix**, a tech solutions company focused on AI, web development, and digital transformation.
+* 💡 **Creative Engineering:** Enjoy combining engineering and creativity by crafting unique **laser-cut products** and exploring the intersection of technology and design.
+* 🌍 **Continuous Learning:** Always learning about cloud technologies, system scalability, and software architecture to push the boundaries of innovation.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://vercel.app" height="170" alt="Stats" />
+<img src="https://vercel.app" height="170" alt="Streak" />
+
+<br/>
+
+<img src="https://vercel.app" alt="Top Langs" />
+
+</div>
+
+---
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ISURU-SAMPYH-SILVA&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<div align="center">
+  <img src="https://vercel.app" alt="GitHub Trophies" />
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ISURU-SAMPYH-SILVA&icon=0&color=0)](https://visitcount.itsvg.in)
 
- 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## ✍️ Random Dev Quote
+
+<div align="center">
+  <img src="https://vercel.app" alt="Random Dev Quote" />
+</div>
+
+---
+
+## 📬 Connect With Me
+
+<div align="center">
+  <p>Let's connect and collaborate!</p>
+  
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+  <a href="https://wa.me" target="_blank">
+    <img src="https://shields.io" alt="WhatsApp" />
+  </a>
+  <a href="mailto:info.iusurusampath@gmail.com" target="_blank">
+    <img src="https://shields.io" alt="Email" />
+  </a>
+  
+  <br/><br/>
+  
+  <img src="https://itsvg.in" alt="Visitor Count" />
+  
+  <p><i>"Stay curious, stay passionate, and build a better future."</i></p>
+</div>
