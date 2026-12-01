@@ -4,13 +4,14 @@
 
 <br/><br/>
 
-<img src="https://demolab.com" alt="Typing Animation" />
+<img src="https://herokuapp.com" alt="Typing Animation" />
 
 <br/>
 
-<img src="https://giphy.com" alt="Coding Animation" width="380px" />
+<img src="https://githubusercontent.com" alt="Coding Animation" width="380px" />
 
 </div>
+
 
 ---
 
