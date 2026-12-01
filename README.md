@@ -1,8 +1,7 @@
 <div align="center">
 
 <!-- Top Dynamic Banner -->
-<img src="https://vercel.app" width="100%" alt="Banner" />
-
+<img src="./image_9b5cb9b1.jpg" width="100%" alt="Isuru Sampath Silva Banner" />
 <br/>
 
 <img src="https://demolab.com" alt="Typing Animation" />
