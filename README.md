@@ -1,6 +1,6 @@
 <div align="center">
 
-![Isuru Sampath Silva Banner](./image_9b5cb9b1.jpg)
+![Isuru Sampath Silva Banner](./image_9b5cb9b1.jpeg)
 
 ### 💻 Network Engineer | 🎨 Web Designer | 🚀 Founder @ NetkrEx
 
