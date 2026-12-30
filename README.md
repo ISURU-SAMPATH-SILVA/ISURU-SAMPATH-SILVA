@@ -2,7 +2,7 @@
 
 ![Isuru Sampath Silva Banner](./image_9b5cb9b1.jpg)
 
-### 💻 Network Engineer | 🎨 Web Designer | 🚀 Founder @ Kyrone
+### 💻 Network Engineer | 🎨 Web Designer | 🚀 Founder @ NetkrEx
 
 *"Turning ideas into reality, one line of code at a time!"*
 
